@@ -10,7 +10,7 @@ The SNiFi project responds to a clear market need by providing easy-to-use softw
 ### Frontend
 ####Folder structure 
 > To create the frontend, we used **React** in combination with **Vite** which is a build tool that aims to provide a faster and leaner development experience for modern web projects. The project structure was based on the Vite + React + TS template and looks as follows. 
-
+```
 ├── .vite
 ├── dist
 ├── node_modules
@@ -28,7 +28,7 @@ The SNiFi project responds to a clear market need by providing easy-to-use softw
 ├── package.json
 ├── package-lock.json
 └── .gitignore
-
+```
 
 ### Backend
 ### AI model

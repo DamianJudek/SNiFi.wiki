@@ -5,5 +5,9 @@ The SNiFi project responds to a clear market need by providing easy-to-use softw
 
 ![main panel](https://github.com/DamianJudek/SNiFi/assets/69302238/b5dd9db6-b8f9-40f0-ba2b-10b913c0aa94)
 
-
-
+## User documentation
+## Maintenance documentation
+### Frontend
+### Backend
+### AI model
+## Architecture

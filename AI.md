@@ -1,6 +1,6 @@
 # Network traffic classifier
 #### Overview
-The ML component of SNiFi involves developing and deploying machine learning models to classify network traffic in IoT environments as either **Attack **or **Benign **using the **CICIoT2023** dataset. Three machine learning models were trained on this dataset, and the model with the best performance was selected for deployment. This part of the project primarily relies on **Python **and the **scikit-learn** library.
+The ML component of SNiFi involves developing and deploying machine learning models to classify network traffic in IoT environments as either **Attack** or **Benign** using the **CICIoT2023** dataset. Three machine learning models were trained on this dataset, and the model with the best performance was selected for deployment. This part of the project primarily relies on **Python** and the **scikit-learn** library.
 
 #### Folder structure
 ```

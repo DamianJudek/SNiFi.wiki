@@ -52,7 +52,7 @@ The ML component of SNiFi involves developing and deploying machine learning mod
 The CICIoT2023 dataset is used to develop the machine learning model for classifying network traffic. It includes various types of network traffic, categorized into **Attack** and **Benign** classes, providing a realistic representation of IoT network traffic and large-scale attacks.
 
 #### CICIoT2023 dataset
-**Source**: E. C. P. Neto, S. Dadkhah, R. Ferreira, A. Zohourian, R. Lu, A. A. Ghorbani. "[CICIoT2023: A real-time dataset and benchmark for large-scale attacks in IoT environment](https://www.mdpi.com/1424-8220/23/13/5941)," Sensor (2023).
+**Source**: E. C. P. Neto, S. Dadkhah, R. Ferreira, A. Zohourian, R. Lu, A. A. Ghorbani. "[CICIoT2023: A real-time dataset and benchmark for large-scale attacks in IoT environment](https://www.mdpi.com/1424-8220/23/13/5941)," Sensor (2023). Detailed information about the dataset can be found on the [University of New Brunswick website](https://www.unb.ca/cic/datasets/iotdataset-2023.html). The dataset can be downloaded from [here](http://205.174.165.80/IOTDataset/CIC_IOT_Dataset2023/).
 
 #### Glossary of features
 1. **Flow_Duration**: Duration of the packet’s flow.

@@ -81,7 +81,29 @@ Accordingly, if the scanned packets appear to be standard traffic, a green promp
 
 
 ### DNS blocked list
+
+This section is used to display which domains have been detected by our software and blocked.
+
+<img width="1321" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/2a52cb4a-184a-4697-8c87-d8a5803266e9">
+
 ### Notifications 
+
+An important element of the SNiFi software is the notification module. In the upper right corner of the application there is a flag icon that indicates whether and how many notifications have been delivered. After clicking the icon, we will be redirected to a page where we can check notifications
+
+<img width="1796" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/9d1f40f3-f032-477b-aba4-fcd663b31c50">
+
+The notifications page is divided into two parts. The **new** part contains previously unread notifications. The elements of this list have an additional **ok** button, clicking which is tantamount to reading and familiarizing yourself with the notification. After clicking the button, the notification will be moved to the **old** section, where previously read notifications are located.
+
+The notification consists of several key elements. The notification type is in the top left corner. The type of notification indicating the detection of a new, previously unknown device in the network is presented below. To the right of the type is the notification date. The number of red stars indicates the level of threat. It is defined on a scale from 1 to 5. Below are the MAC and IP addresses of the device they concern. At the very bottom we can read the description of the alert.
+
+<img width="424" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/cca2c05b-f1ea-416d-ab54-82c9bb223411">
+
+We distinguish four types of notifications
+* new device detection
+* changing the address of one of the devices
+* device disappearing from the network
+* DNS query blocking
+
 #### Notifications icon
 #### Notifications view
 #### Notification ways

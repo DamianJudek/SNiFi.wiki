@@ -21,8 +21,29 @@ The purpose of this component is to show current statistics on blocked traffic t
 
 <img width="1799" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/333709d8-c578-4f20-8158-fed74701a846">
 
+The **Period** column informs about the operating time of the DNS module (in number of days). Then, in the **Queries** column there is the number of queries to DNS domains that were intercepted by the module. **Blocked queries** tells you how many of these queries were classified as suspicious and blocked. The **Blocked (%)** column shows what percentage of the total communication is blocked. The last column called **Rules** informs how many rules for blocking suspicious DNS domains are active. Rules are updated at intervals of 5 minutes
 
 ### Connected devices
+
+The purpose of this component is to inform the user about available devices on the network. Here you can find information such as device name, mac address, network connection status, and availability for the last 10 network scans.
+
+<img width="798" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/40a90a3e-02e6-4d13-98a5-048b47b6e3d7">
+
+If a new device appears on the network you will be notified via the channels you have defined. A new entry with the device will appear in the Connected devices list. It will be marked with a **new** label in the upper left corner as below.
+
+<img width="765" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/4d6aab85-2cad-4c46-b6f4-aa3a7b0f5744">
+
+After clicking the button in the verified column, the device will be added to the known devices group and the **new** label will disappear. If you do not recognise this device, we recommend clicking the button in the **blocked** column, which will cut off this device's access to the network. After turning off network access, the device will change its status to "blocked". By hovering the cursor over a particular line in the availability column, we can see what the device's status was like for the last 10 scans. Information about the scan date will appear below. A gray dash means that the device was turned off at that time, a red dash means that the device was locked, and a green dash means that the device had access to the network and was online.
+
+<img width="765" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/91bbb95a-7942-45dc-8ba3-dcbb27a7be8f">
+
+If the device list is being refreshed, you will see a loading icon as below.
+
+<img width="563" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/c38dd95e-8650-4624-a619-5dedb54116cc">
+
+
+
+
 ### Manual scan box
 ### DNS blocked list
 ### Notifications 

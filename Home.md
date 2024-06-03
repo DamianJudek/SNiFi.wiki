@@ -392,7 +392,16 @@ This data reduction strategy was primarily used during the initial phase of data
 
 #### Model training and selection
 - **Training**: Models were trained using **scikit-learn**. Three models were evaluated: **Random Forest**, **Logistic Regression**, and **SVM**.
+- **Handling class imbalance**: The dataset exhibited class imbalance, with significantly more attack instances compared to benign instances. To address this, Synthetic Minority Over-sampling Technique (SMOTE) was applied to generate synthetic samples for the minority class (benign).
 - **Selection**: The best-performing model, **Random Forest** (`RF_model_v1.1.0.pkl`), was selected for deployment based on accuracy and other performance metrics.
+
+#### Metrics
+The following metrics were used to evaluate model performance:
+- **Accuracy**: The proportion of true results (both true positives and true negatives) among the total number of cases examined.
+- **Precision**: The proportion of true positives among the total number of positive predictions.
+- **Recall**: The proportion of true positives identified correctly among all actual positives.
+- **F1 Score**: The harmonic mean of precision and recall, providing a balance between the two.
+- **Confusion Matrix**: A summary of prediction results on a classification problem, showing the number of true positives, true negatives, false positives, and false negatives.
 
 #### Deployment
 - **Model deployment**: The model is saved in a .pkl file and loaded into a Flask application for prediction.

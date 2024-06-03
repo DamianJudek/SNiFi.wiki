@@ -6,6 +6,34 @@ The SNiFi project responds to a clear market need by providing easy-to-use softw
 ![main panel](https://github.com/DamianJudek/SNiFi/assets/69302238/b5dd9db6-b8f9-40f0-ba2b-10b913c0aa94)
 
 ## User documentation
+
+There is user documentation intended to explain the functionality of the SNiFi system. The first steps that need to be taken are to connect the device to the WiFi network in which it is to operate. There is user documentation intended to explain the functionality of the SNiFi system. The first steps that need to be taken are to connect the device to the WiFi network in which it is to operate. Then enter the browser and enter the address _localhost:80_ in the search bar.
+
+<img width="475" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/ac499d80-21c1-48d7-8b18-bbea065e788a">
+
+We will see the SNiFi system management panel as below. The individual modules will be explained below.
+
+<img width="1799" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/2952250e-516b-48d7-85d1-a36a34caf822">
+
+### DNS queries statistics
+
+The purpose of this component is to show current statistics on blocked traffic to suspicious domains. The first column called **Protection** informs us about the current state of the DNS scanning module. Its values ​​are **enabled** and **disabled**. Protection can be turned on or off in the settings, more information can be found in the Settings section
+
+<img width="1799" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/333709d8-c578-4f20-8158-fed74701a846">
+
+
+### Connected devices
+### Manual scan box
+### DNS blocked list
+### Notifications 
+#### Notifications icon
+#### Notifications view
+#### Notification ways
+### Settings
+#### Integrations
+#### DNS tab
+
+
 ## Maintenance documentation
 ### Frontend
 

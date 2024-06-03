@@ -41,10 +41,45 @@ If the device list is being refreshed, you will see a loading icon as below.
 
 <img width="563" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/c38dd95e-8650-4624-a619-5dedb54116cc">
 
-
-
-
 ### Manual scan box
+
+The purpose of this component is to be able to perform manual batch scanning of packets captured by devices such as wireshark. This package will be analysed by the AI ​​system.
+
+
+<img width="587" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/b39a17d2-c364-43c2-a50d-cf9c3680810b">
+
+
+Component accepts files with the `.pcap` extension with a maximum size of **15MB**. The file can be sent by clicking the `choose file` button or using the convenient drag and drop mechanism. If you select a file that does not match the extension or is too large, an error message will be displayed.
+
+
+<img width="587" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/f4ef2d9e-0fcb-41fa-b857-e15e219b5ef3">
+
+
+After selecting the correct file that meets the requirements, the name of the selected file will appear in the upper part of the component, the button will change color and the scanning option will be enabled.
+
+
+<img width="587" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/f2233467-0506-4cc2-a5fe-e1c516cf91e7">
+
+
+Scanning the file takes approximately 30 seconds. During this time, appropriate information will be displayed that the file is being processed.
+
+
+<img width="587" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/5f4372dd-9f29-42bb-880d-9a6a8e40cb78">
+
+
+If the file is classified by the AI ​​model as an attack, a red prompt will be displayed. The number of scanned packets and the percentage indicating the probability with which we believe that it is an attack/not an attack will be shown.
+
+
+<img width="587" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/39208c68-d40a-41f9-9cca-dcf14c65c303">
+
+
+Accordingly, if the scanned packets appear to be standard traffic, a green prompt will be displayed. At this point you can also click the **Scan other file** button to start scanning other files
+
+
+<img width="643" alt="image" src="https://github.com/DamianJudek/SNiFi/assets/69302238/9c3b0fe5-f967-4dcd-8184-04fed39dee32">
+
+
+
 ### DNS blocked list
 ### Notifications 
 #### Notifications icon

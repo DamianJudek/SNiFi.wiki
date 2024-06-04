@@ -278,8 +278,81 @@ For application development purposes, the `/design` path has been added. Most of
 
 
 ### Backend
-...
-...
+
+The backend of SNiFi is built using Flask and provides a RESTful API for network traffic monitoring and management. The backend handles network discovery scans, device updates, DNS statistics, and integrations for notifications.
+
+#### Folder Structure
+```
+├── daemon
+│   ├── device_daemon.py
+│   ├── discovery_daemon.py
+│   ├── notification_daemon.py
+├── schedulers
+│   ├── scheduler_manager.py
+├── util
+│   ├── iputil.py
+├── app.py
+├── requirements.txt
+└── README.md
+```
+#### Dependencies
+Dependencies for the backend are listed in the requirements.txt file. They include:
+
+Flask
+Flask-RESTful
+Flask-CORS
+Flasgger
+pymongo
+AdGuardHome
+python-nmap
+
+Also backend service is dependant on Mongo Database. And optionally extended with AdguardHome service for DNS proxy functionality.
+
+#### Logs and api docs
+
+By default logging is configured at the DEBUG level to capture detailed information about the application's operation. 
+
+The Swagger documentation is integrated to provide an interactive API documentation interface and is available on `/apidocs/index.html` route.
+
+#### Features
+ 
+##### Network Scans
+The Scans and ScanResult resources provide endpoints to retrieve scan details and results. The StartDiscovery resource starts a comprehensive scan of a network. Results are being used to track devices behaviors that may change in case of possible network threat. 
+
+##### DNS Protection
+The Protection, DnsStats, and DnsQueries resources manage DNS protection and provide DNS statistics. The optional service AdguardHome is required to run this feature.
+
+##### Notifications and Integrations
+The Integrations and Notifications resources handle integration configurations and notifications. Currently Discord and Telegram are being supported with possible expansion to other messaging services.
+
+#### Technical details
+
+In order to work with and extend functionality of SNiFi backend service, one must understand the basic principles of application inner workings.
+
+##### Adding Resources to the API
+Routes for all endpoints are declared in app.py file. You can add endpoint by creating your resource and passing it to appropriate route just like any other endpoint shown below:
+
+```python
+api.add_resource(Devices, '/devices')
+api.add_resource(StartDiscovery, '/start_discovery')
+api.add_resource(Scans, '/scans')
+api.add_resource(ScanResult, '/scan_result/<string:scan_id>')
+api.add_resource(UpdateDevice, '/device/<string:mac_addr>/update')
+
+api.add_resource(Protection, '/protection')
+api.add_resource(DnsStats, '/dns_stats')
+api.add_resource(DnsQueries, '/dns_queries')
+
+api.add_resource(Integrations, '/integrations')
+
+api.add_resource(Notifications, '/notifications')
+api.add_resource(NotificationSeen, '/notification_seen/<string:uid>')
+
+api.add_resource(HealthCheck, '/health_check')
+```
+
+#### Starting the Server
+The server is started with the specified port. By default it is 5000. Make sure that ports form this and other services don't collide with each other.
 
 ### Network traffic classifier
 #### Overview

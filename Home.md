@@ -492,3 +492,18 @@ The following metrics were used to evaluate model performance:
 ---
 
 ## Architecture
+
+The SNiFi architecture consists of two devices connected to each other. For the purposes of the project and the complexity of the AI ​​model, we used RaspberryPi version 4. It has 4GB of RAM and a quad-core processor clocked at 1.8 GHz. We connected the Alfa Networks AWUS036ACS WiFi adapter to RaspberryPi. It supports package injection for sending deauthorization packets. The whole thing is delivered in an elegant housing as shown in the picture below.
+
+![SNiFi device](https://github.com/DamianJudek/SNiFi/assets/69302238/f4ef4ab5-7a49-4b03-9214-20c51782560d)
+
+### Physical architecture
+
+The physical architecture consists of the device mentioned above. After connecting to the WiFi network and turning it on, it is basically ready to work. All you need to do is configure the notification method.
+
+![PhysicalArchitecture](https://github.com/DamianJudek/SNiFi/assets/69302238/d0799289-4afb-435b-a756-8cf0ca9dc85d)
+
+
+### Software architecture
+
+![SoftwareArchitecture](https://github.com/DamianJudek/SNiFi/assets/69302238/9c32da58-e0e2-4047-b812-c301c43966ab)

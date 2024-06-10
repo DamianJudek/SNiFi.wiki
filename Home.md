@@ -104,12 +104,34 @@ We distinguish four types of notifications
 * device disappearing from the network
 * DNS query blocking
 
-#### Notifications icon
-#### Notifications view
-#### Notification ways
 ### Settings
 #### Integrations
+
+In this section you can integrate the SNiFi notification module with platforms such as Discord and Telegram. At the very beginning, after entering the integration settings view, you will see empty input fields. The button in the lower right corner of the page is disabled. If you change any polish, it will go into active mode and change its color to a brighter one.
+
+![image](https://github.com/DamianJudek/SNiFi/assets/69302238/e1a27e00-23e2-42d4-8962-07bab21fae95)
+
+##### Discord
+
+In order to configure notifications to the Discord application, you need to provide the webhook url in the Discord integration layer. To obtain it, you must first create your own Discord server. Its creation is very simple and only takes a few minutes. You can refer to the Discord [documentation](https://discord.com/blog/starting-your-first-discord-server) when creating a new server. When creating the server, name it according to your preferences, e.g. "SNiFi home alerts". After creating the server, go to the server settings, then to the integrations tab and create a new webhook. Copy it and enter it in the SNiFi application. From now on you can enjoy notifications in the Discord app!
+
+
+![image](https://github.com/DamianJudek/SNiFi/assets/69302238/7dcc5d4b-87ea-48a5-8ea7-5036d946ce47)
+
+
+##### Telegram
+The SNiFi system also offers integration with the Telegram messenger. In its case, configuration is simple but requires a little more work on your part. To configure alerts in the Telegram application, you must provide us with chat_id and bot token. To create your own bot, please use these step-by-step [instructions](https://sarafian.github.io/low-code/2020/03/24/create-private-telegram-chatbot.html).
+
 #### DNS tab
+
+In this part of the settings you can enable or disable detection of queries to suspicious DNS domains. By default, protection is enabled, indicated by the green inscription enabled.
+
+![image](https://github.com/DamianJudek/SNiFi/assets/69302238/e61c75fe-313a-458c-99fb-7e935e579209)
+
+If for some reason you decide to turn off protection, click the switch on the right. You should see a warning at the top of the screen that protection has been disabled. The inscription behind Protections is: will change to the yellow disabled inscription.
+
+![image](https://github.com/DamianJudek/SNiFi/assets/69302238/965b5b06-c95a-44c6-bd93-3e882e5bd604)
+
 
 
 ## Maintenance documentation
